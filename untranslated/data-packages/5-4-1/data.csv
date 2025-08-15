@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Calculated by UNSD based on available country data from the Time use survey in Egypt  to apply ICATUS.,SL_DOM_TSPD,818,F,Y_GE10,PT,2025-03-13T00:00:00,2015,22.36111
+2015,A,0,Calculated by UNSD based on available country data from the Time use survey in Egypt  to apply ICATUS.,SL_DOM_TSPD,818,M,Y_GE10,PT,2025-03-13T00:00:00,2015,2.43056
+2015,A,0,Calculated by UNSD based on available country data from the Time use survey in Egypt  to apply ICATUS.,SL_DOM_TSPDCW,818,F,Y_GE10,PT,2025-03-13T00:00:00,2015,3.54167
+2015,A,0,Calculated by UNSD based on available country data from the Time use survey in Egypt  to apply ICATUS.,SL_DOM_TSPDCW,818,M,Y_GE10,PT,2025-03-13T00:00:00,2015,0.55556
+2015,A,0,Calculated by UNSD based on available country data from the Time use survey in Egypt  to apply ICATUS.,SL_DOM_TSPDDC,818,F,Y_GE10,PT,2025-03-13T00:00:00,2015,18.81944
+2015,A,0,Calculated by UNSD based on available country data from the Time use survey in Egypt  to apply ICATUS.,SL_DOM_TSPDDC,818,M,Y_GE10,PT,2025-03-13T00:00:00,2015,1.875

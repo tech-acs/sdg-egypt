@@ -1,0 +1,27 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2014,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,81.0
+2015,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,84.8
+2016,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,87.5
+2017,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,97.8
+2018,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,98.3
+2019,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,99.1
+2020,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,99.4
+2021,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,98.4
+2022,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,97.4
+2023,A,0,Aged 15-74.,ITU estimate.,IT_MOB_OWN,818,None,PT,2025-03-06T00:00:00,2023,97.4
+2014,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,79.0
+2015,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,82.9
+2016,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,84.2
+2017,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,97.1
+2018,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,97.2
+2019,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,98.4
+2020,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,99.9
+2022,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,F,PT,2025-03-06T00:00:00,2022,96.2
+2014,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,82.9
+2015,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,86.6
+2016,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,90.7
+2017,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,98.6
+2018,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,99.3
+2019,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,99.8
+2020,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,98.9
+2022,A,0,Aged 15-74.,Ministry of Communications and Information Technology,IT_MOB_OWN,818,M,PT,2025-03-06T00:00:00,2022,98.6

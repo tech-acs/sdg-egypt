@@ -1,0 +1,12 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1990,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,6.9
+1995,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,2.8
+1999,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,4.4
+2004,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,5.0
+2008,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,5.0
+2010,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,4.4
+2012,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,3.9
+2015,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,4.7
+2017,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,5.3
+2019,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,5.1
+2021,A,0,Based on data from HIECS. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,818,B50,PT,2025-08-11T00:00:00,2021,4.4

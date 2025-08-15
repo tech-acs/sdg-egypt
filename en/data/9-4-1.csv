@@ -1,0 +1,93 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,BASE_PER,Value
+2000,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,100.1
+2001,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,111.73
+2002,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,113.49
+2003,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,117.82
+2004,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,128.53
+2005,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,145.03
+2006,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,152.13
+2007,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,163.59
+2008,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,170.86
+2009,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,174.45
+2010,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,176.92
+2011,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,182.79
+2012,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,189.23
+2013,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,189.37
+2014,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,193.35
+2015,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,199.54
+2016,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,207.51
+2017,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,218.16
+2018,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,212.81
+2019,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,194.54
+2020,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,205.03
+2021,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,218.93
+2022,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,None,T,2025-02-19T00:00:00,2022,,217.81
+2000,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,25.29
+2001,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,32.81
+2002,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,30.85
+2003,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,28.65
+2004,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,23.72
+2005,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,33.1
+2006,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,34.28
+2007,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,39.23
+2008,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,36.37
+2009,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,31.53
+2010,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,31.77
+2011,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,31.79
+2012,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,28.19
+2013,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,31.59
+2014,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,28.82
+2015,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,28.61
+2016,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,31.23
+2017,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,37.06
+2018,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,40.14
+2019,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,31.94
+2020,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,30.09
+2021,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,34.39
+2022,A,6,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2,818,ISIC4_C10T32X19,T,2025-02-19T00:00:00,2022,,35.7
+2000,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.14
+2001,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.151
+2002,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.148
+2003,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.149
+2004,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.156
+2005,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.169
+2006,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.166
+2007,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.167
+2008,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.162
+2009,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.158
+2010,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.153
+2011,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.155
+2012,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.157
+2013,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.152
+2014,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.151
+2015,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.149
+2016,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.149
+2017,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.15
+2018,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.139
+2019,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.12
+2020,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.122
+2021,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.127
+2022,A,0,"IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/statistics",EN_ATM_CO2GDP,818,None,KG_PER_CON_USD,2025-02-19T00:00:00,2022,2021,0.118
+2000,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.825
+2001,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,1.025
+2002,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.927
+2003,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.845
+2004,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.687
+2005,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.918
+2006,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.899
+2007,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.959
+2008,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.823
+2009,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.688
+2010,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.66
+2011,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.667
+2012,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.587
+2013,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.643
+2014,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.56
+2015,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.539
+2016,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.584
+2017,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.679
+2018,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.702
+2019,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.544
+2020,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.505
+2021,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.58
+2022,A,0,"UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2024), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",EN_ATM_CO2MVA,818,ISIC4_C,KG_PER_CON_USD,2025-03-04T00:00:00,2022,2015,0.55

@@ -1,0 +1,22 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,36.19
+2001,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,32.18
+2002,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,32.49
+2003,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,32.18
+2004,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,26.8
+2005,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,28.51
+2006,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,25.67
+2007,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,25.71
+2008,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,25.71
+2009,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC3_D,PT,2025-02-27T00:00:00,2009,,24.26
+2010,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,23.51
+2011,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,21.14
+2012,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,20.61
+2013,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,17.85
+2014,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,13.88
+2015,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,18.29
+2016,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,21.92
+2017,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,21.44
+2018,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,30.86
+2019,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,29.13
+2020,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,818,ISIC4_C,PT,2025-02-27T00:00:00,2020,Output used as a substitue for missing value added,18.75

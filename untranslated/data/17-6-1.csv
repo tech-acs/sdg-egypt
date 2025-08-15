@@ -1,0 +1,135 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2002,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06681
+2003,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.07045
+2004,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.09967
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.17386
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.31261
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.56651
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.89646
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.23139
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.62746
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.02567
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.45679
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.80726
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.14562
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.84188
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,4.39685
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,5.04732
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,6.26825
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,7.04131
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,8.53963
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,9.76582
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,10.68325
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,None,PER_100_POP,2025-03-03T00:00:00,2023,,10.86445
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,1.10576
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,1.50175
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,1.85116
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.16951
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.23398
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.42458
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.87562
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.9832
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,3.18991
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,1.44711
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.2026
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,4.94e-07
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,5.86e-06
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,6.93e-06
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,5.8e-06
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0892
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.12349
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.17217
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.28672
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.57257
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.71946
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.96374
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.31467
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.43849
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,3.90747
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.37832
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00023
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,9.78e-05
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.07e-05
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.48e-05
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00021
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00029
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00056
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00056
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00071
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00158
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00252
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.09899
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.41893
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.91557
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,6.46039
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,8.5394
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,9.76572
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,10.68323
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,818,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,10.86443
+2002,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,50937.0
+2003,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,54850.0
+2004,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,79217.0
+2005,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,140999.0
+2006,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,258526.0
+2007,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,477432.0
+2008,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,769744.0
+2009,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1077489.0
+2010,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1451628.0
+2011,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1845249.0
+2012,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,2288773.0
+2013,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,2676263.0
+2014,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,3067878.0
+2015,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,3826410.0
+2016,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,4469164.0
+2017,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,5233872.0
+2018,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,6624421.0
+2019,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,7573148.0
+2020,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,9335108.0
+2021,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,10835865.0
+2022,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,12031289.0
+2023,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,None,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,12443682.0
+2009,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,967554.0
+2010,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1339498.0
+2011,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1686276.0
+2012,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,2021136.0
+2013,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,2129731.0
+2014,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,2364656.07
+2015,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,2864038.0
+2016,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,3032258.0
+2017,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,3307807.1
+2018,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1529331.58
+2019,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,217898.0
+2020,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,0.54
+2021,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,6.5
+2022,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,7.8
+2023,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,6.64
+2009,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,78053.0
+2010,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,110149.0
+2011,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,156835.0
+2012,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,267113.0
+2013,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,545856.0
+2014,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,701678.5
+2015,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,959859.0
+2016,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1336287.0
+2017,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1491653.52
+2018,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,4129492.8
+2019,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,406894.0
+2020,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,246.0
+2021,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,108.5
+2022,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,12.0
+2023,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,16.95
+2009,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,185.0
+2010,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,257.0
+2011,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,513.0
+2012,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,524.0
+2013,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,676.0
+2014,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,1543.43
+2015,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,2513.0
+2016,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,100620.0
+2017,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,434411.38
+2018,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,967596.62
+2019,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,6948356.0
+2020,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,9334861.0
+2021,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,10835750.0
+2022,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,12031269.2
+2023,A,0,Ministry of Communications and Information Technology,IT_NET_BBNDN,818,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Provisional figure,12443658.41

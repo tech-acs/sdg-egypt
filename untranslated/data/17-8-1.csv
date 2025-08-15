@@ -1,0 +1,43 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,0.6
+2001,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,0.8
+2002,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,2.7
+2003,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,4.0
+2004,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,11.9
+2005,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,12.8
+2006,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,13.7
+2007,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,16.0
+2008,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,18.0
+2009,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,20.0
+2010,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,21.6
+2011,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,25.6
+2012,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,26.4
+2013,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,29.4
+2014,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,33.9
+2015,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,37.8
+2016,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,41.2
+2017,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,45.0
+2018,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,46.9
+2019,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,57.3
+2020,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,71.9
+2021,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,72.1
+2022,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,72.2
+2023,A,0,ITU estimate.,IT_USE_II99,818,None,PT,2025-03-08T00:00:00,2023,Aged 15-74.,72.7
+2013,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,26.4
+2014,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,31.1
+2015,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,34.8
+2016,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,38.2
+2017,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,39.8
+2018,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,41.3
+2019,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,53.0
+2020,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,70.5
+2022,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,F,PT,2025-03-08T00:00:00,2022,Aged 15-74.,65.2
+2013,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,32.3
+2014,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,36.6
+2015,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,40.8
+2016,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,44.2
+2017,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,50.0
+2018,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,52.4
+2019,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,61.5
+2020,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,73.2
+2022,A,0,Ministry of Communications and Information Technology,IT_USE_II99,818,M,PT,2025-03-08T00:00:00,2022,Aged 15-74.,79.3

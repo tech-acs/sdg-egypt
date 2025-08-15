@@ -1,0 +1,48 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2005,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,92.0
+2006,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,92.0
+2007,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.6
+2008,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.6
+2009,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.7
+2010,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.7
+2011,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.7
+2012,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2013,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2014,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2015,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2016,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2017,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2018,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2019,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.83
+2020,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.83
+2021,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2022,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.85
+2023,A,0,Ministry of Communications and Information Technology,IT_MOB_2GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.87
+2009,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,77.0
+2010,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,87.0
+2011,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,91.0
+2012,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,94.0
+2013,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,95.0
+2014,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,95.4
+2015,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,97.8
+2016,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,98.71
+2017,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,98.71
+2018,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,98.71
+2019,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.12
+2020,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.2
+2021,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.5
+2022,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.7
+2023,A,0,Ministry of Communications and Information Technology,IT_MOB_3GNTWK,818,PT,2025-03-06T00:00:00,2023,,99.8
+2014,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,0.0
+2015,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,0.0
+2016,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,0.0
+2017,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,61.0
+2018,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,89.0
+2019,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,95.1
+2020,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,96.0
+2021,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,98.0
+2022,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,98.0
+2023,A,0,Ministry of Communications and Information Technology,IT_MOB_4GNTWK,818,PT,2025-03-06T00:00:00,2023,Estimated,98.0
+2021,A,0,Ministry of Communications and Information Technology,IT_MOB_5GNTWK,818,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2022,A,0,Ministry of Communications and Information Technology,IT_MOB_5GNTWK,818,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2023,A,0,Ministry of Communications and Information Technology,IT_MOB_5GNTWK,818,PT,2025-03-08T00:00:00,2023,Data not available,0.0
